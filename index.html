@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto Profesional</title>
+
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Custom styles for modern background */
+        body {
+            background-image: url('./images/fondo.jpg');
+            background-repeat: repeat;
+            background-attachment: fixed;
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* A subtle fade-in animation for the content */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Staggered animation delays */
+        .logo-animation {
+            animation-delay: 0.2s;
+        }
+        .contact-animation {
+            animation-delay: 0.5s;
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <!-- Header with logo -->
+    <header class="w-full p-4 sm:p-6">
+        <div class="fade-in-up logo-animation flex justify-center">
+            <img src="./images/logo.jpg" alt="Logo" class="w-32 h-auto sm:w-48">
+        </div>
+    </header>
+
+    <!-- Contact section -->
+    <main class="min-h-screen w-full flex flex-col items-center p-4 sm:p-6">
+        <div class="fade-in-up contact-animation w-full max-w-2xl bg-white/80 backdrop-blur-xl rounded-2xl shadow-lg p-8 border border-slate-200/50">
+            <!-- Horizontal contact box -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-8 text-center sm:text-left">
+                <a href="mailto:info@gtarquitectura.pro" class="group flex items-center gap-4 transition-transform duration-300 hover:scale-[1.02]">
+                    <div class="bg-slate-100 rounded-full p-3 group-hover:bg-yellow-400/20 transition-colors duration-300">
+                        <!-- Email Icon SVG -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-500 group-hover:text-yellow-600 transition-colors duration-300" viewBox="0 0 20 20" fill="currentColor">
+                          <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                          <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                        </svg>
+                    </div>
+                    <span class="font-medium tracking-wide group-hover:text-slate-900">info@gtarquitectura.pro</span>
+                </a>
+
+                <a href="tel:651819828" class="group flex items-center gap-4 transition-transform duration-300 hover:scale-[1.02]">
+                    <div class="bg-slate-100 rounded-full p-3 group-hover:bg-yellow-400/20 transition-colors duration-300">
+                        <!-- Phone Icon SVG -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-500 group-hover:text-yellow-600 transition-colors duration-300" viewBox="0 0 20 20" fill="currentColor">
+                          <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                        </svg>
+                    </div>
+                    <span class="font-medium tracking-wide group-hover:text-slate-900">651 819 828</span>
+                </a>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
+
